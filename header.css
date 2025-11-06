@@ -1,0 +1,19 @@
+
+  .contact,.portofolio,.join-our-community,.packages{
+   color: white;
+   font-family: 'Courier New', Courier, monospace;
+   height: 25px;
+   border-bottom-width: 1px;
+   border-bottom-color:white;
+   border-style: solid;
+   margin-left: 5px;
+  margin-top:10px;
+  cursor: pointer;
+  transition: opacity 0.5s;
+  border: radius 15px; ;
+}
+    
+.contact:hover,.portofolio:hover,.join-our-community:hover,.packages:hover{
+  opacity: 0.5;
+}
+.contact:active,.portofolio:active,.join-our-community:active,.packages:active{  opacity: 0.3;}
